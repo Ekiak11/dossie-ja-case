@@ -1,0 +1,12 @@
+{
+  "name": "dossie-ja-case",
+  "version": "1.0.0",
+  "description": "Estudo de caso do Dossiê Já: dossiê de CNPJ vendido pelo WhatsApp, com n8n, Supabase e Pix.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
